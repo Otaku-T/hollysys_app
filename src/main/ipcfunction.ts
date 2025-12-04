@@ -5,7 +5,14 @@ import chokidar from 'chokidar'
 import * as XLSX from 'xlsx'
 import { XMLParser } from 'fast-xml-parser'
 import { XMLBuilder } from 'fast-xml-parser'
-import { transpose, groupByFirstColumn, unflattenInputidx, mergeRowsByFirst } from './count' // 引入新文件
+import {
+  transpose,
+  groupByFirstColumn,
+  unflattenInputidx,
+  mergeRowsByFirst,
+  hmiLSjson,
+  hmiSKjson
+} from './count' // 引入新文件
 // 定义目录节点类型
 export interface DirectoryNode {
   path: string
@@ -82,20 +89,6 @@ global.chokidarWatchers = []
 global.stopWatching = () => {
   global.chokidarWatchers.forEach((watcher) => watcher.close())
   global.chokidarWatchers = []
-}
-// 测试函数
-export async function test_sw(): Promise<void> {
-  try {
-    await dialog.showMessageBox({
-      type: 'question',
-      title: '问题',
-      message: '请先选择要操作的文件夹！'
-    })
-  } catch (error) {
-    // 记录错误并重新抛出
-    console.error('测试错误:', error)
-    throw error
-  }
 }
 /**
  * 打开文件对话框并返回选中的目录结构
@@ -964,8 +957,11 @@ export async function hollysysSTExcel(): Promise<void> {
 // 修改画面,相应IPC函数
 export async function hollysysHIM_m(): Promise<void> {
   try {
-    const excelpath = join(global.globalpaths[0], '组态', '画面修改.xlsx')
-    if (!excelpath) {
+    const workspaceFolder = join(global.globalpaths[0], '组态')
+    // 获取当前工作区路径 点名替换.xlsx
+    const folderPath1 = join(workspaceFolder, '画面修改.xlsx')
+    const Exceldata = readExcelFile(folderPath1) // 调用函数读取Excel文件
+    if (!Exceldata) {
       await dialog.showMessageBox({
         type: 'question',
         title: '问题',
@@ -982,10 +978,6 @@ export async function hollysysHIM_m(): Promise<void> {
       defaultId: 5, // 默认选中第一个按钮（是）
       cancelId: 5 // 按ESC时视为取消
     })
-    const workspaceFolder = join(global.globalpaths[0], '组态')
-    // 获取当前工作区路径 点名替换.xlsx
-    const folderPath1 = join(workspaceFolder, '画面修改.xlsx')
-    const Exceldata = readExcelFile(folderPath1) // 调用函数读取Excel文件
     //对输出的Exceldata.jsonData[1]再次划分
     if (
       !Exceldata ||
@@ -1239,8 +1231,10 @@ export async function hollysysHIM_m(): Promise<void> {
                 const pro = 7 + (k + 1) * 2
                 HmiJson.document.elements[j].symbolInfo[k].propertyDefault =
                   Excelgroup_3d[i][index][pro]
-                HmiJson.document.elements[j].symbolInfo[k].propertyDefaultIndex =
-                  Excelgroup_3d[i][index][pro]
+                if (HmiJson.document.elements[j].symbolInfo[k].propertyDefaultIndex) {
+                  HmiJson.document.elements[j].symbolInfo[k].propertyDefaultIndex =
+                    Excelgroup_3d[i][index][pro]
+                }
               }
             }
             index += 1
@@ -1279,8 +1273,12 @@ export async function hollysysHIM_m(): Promise<void> {
 // 生成画面,相应IPC函数
 export async function hollysysHIM_c(): Promise<void> {
   try {
-    const excelpath = join(global.globalpaths[0], '组态', '标准画面.xlsx')
-    if (!excelpath) {
+    const workspaceFolder = join(global.globalpaths[0], '组态')
+    // 获取当前工作区路径 点名替换.xlsx
+    const folderPath1 = join(workspaceFolder, '标准画面.xlsx')
+    const folderPath2 = join(workspaceFolder, '画面修改输出')
+    const Exceldata = readExcelFile(folderPath1) // 调用函数读取Excel文件
+    if (!Exceldata) {
       await dialog.showMessageBox({
         type: 'question',
         title: '问题',
@@ -1293,14 +1291,68 @@ export async function hollysysHIM_c(): Promise<void> {
       type: 'info',
       title: '信息',
       message: '生成什么画面?',
-      buttons: ['顺控', '联锁', '取消'], // 按钮顺序影响返回值
-      defaultId: 2, // 默认选中第3个按钮（是）
-      cancelId: 2 // 按ESC时视为取消
+      buttons: ['顺控', '联锁', 'IDTU', '取消'], // 按钮顺序影响返回值
+      defaultId: 3, // 默认选中第3个按钮（是）
+      cancelId: 3 // 按ESC时视为取消
     })
+    // 0顺控 1联锁 2IDTU 3取消
     if (RWexcel.response === 0) {
-      console.log('顺控')
+      const Excells_3d = Exceldata.jsonData[0]
+      // 获取文件路径
+      const hmiFilePath = join(__dirname, '../../resources', 'SK001.mgp7')
+      // 动态读取文件内容
+      const hmiFileContent = fs.readFileSync(hmiFilePath, 'utf8')
+      // 2. 解析外层JSON结构
+      const HmiJson = JSON.parse(hmiFileContent)
+      HmiJson.document.elements = hmiSKjson(Excells_3d)
+      HmiJson.document.pageproperty.name = Excells_3d[0][6]
+      //修改对象ID
+      for (let j = 0; j < HmiJson.document.elements.length; j++) {
+        HmiJson.document.elements[j].id = j
+      }
+      // 将修改后的JSON对象转换回字符串（保留2个空格缩进）
+      const file = Excells_3d[0][6] + '.mgp7'
+      const updatedData = JSON.stringify(HmiJson, null, 2)
+      const folderPathout = join(folderPath2, file)
+      // 将修改后的内容写回原文件
+      fs.writeFile(folderPathout, updatedData, 'utf8', (err) => {
+        if (err) {
+          console.error('文件写入错误:', err)
+        } else {
+          console.log('保存路径', folderPathout)
+        }
+      })
     } else if (RWexcel.response === 1) {
-      console.log('联锁')
+      const Excells_3d = groupByFirstColumn(Exceldata.jsonData[1])
+      // 获取文件路径
+      const hmiFilePath = join(__dirname, '../../resources', 'LS001.mgp7')
+      // 动态读取文件内容
+      const hmiFileContent = fs.readFileSync(hmiFilePath, 'utf8')
+      // 2. 解析外层JSON结构
+      const HmiJson = JSON.parse(hmiFileContent)
+      // console.log(Excells_3d.length)
+      for (let i = 0; i < Excells_3d.length; i++) {
+        HmiJson.document.elements = hmiLSjson(Excells_3d[i])
+        HmiJson.document.pageproperty.name = Excells_3d[i][0][0]
+        //修改对象ID
+        for (let j = 0; j < HmiJson.document.elements.length; j++) {
+          HmiJson.document.elements[j].id = j
+        }
+        // 将修改后的JSON对象转换回字符串（保留2个空格缩进）
+        const file = Excells_3d[i][0][0] + '.mgp7'
+        const updatedData = JSON.stringify(HmiJson, null, 2)
+        const folderPathout = join(folderPath2, file)
+        // 将修改后的内容写回原文件
+        fs.writeFile(folderPathout, updatedData, 'utf8', (err) => {
+          if (err) {
+            console.error('文件写入错误:', err)
+          } else {
+            console.log('保存路径', folderPathout)
+          }
+        })
+      }
+    } else if (RWexcel.response === 2) {
+      console.log('IDTU')
     } else {
       console.log('取消')
       return
@@ -1452,28 +1504,32 @@ async function createDirectory3(path3: string): Promise<void> {
     // 顺控画面
     const workbook2 = XLSX.utils.book_new()
     const worksheetData21 = [
-      ['顺控步', '运行时间', '阀门或泵', '阀门或泵', '阀门或泵', '描述', '模拟量显示'],
-      ['所有被控量', 'TIME01', '1000XV001', '1000XV002', '1000P001', '1000PIC001', '1000HIC001'],
-      ['S1', '5S', '开', '开', '关', '0', '20', '第一步开阀'],
-      ['S2', '20S', '开', '关', '关', '自动', '50', '第二步关阀', '1000PT001']
+      ['顺控步', '步时间:S', '1.阀门或泵', '2.描述', '3.开关量显示', 'G1填写顺控名', 'hollysys'],
+      ['100STEP01', 'TIME01', '1000XV001', '1000XV002', '1000P001', '步描述'],
+      ['S-1', '0', '开', '开', '关', '初始状态', '1000lj01'],
+      ['S1', '5', '开', '开', '关', '升压开阀门1', '1000lj02', '1000lj21'],
+      ['S2', '20', '开', '关', '关', '泄压开阀门2', '1000lj03']
     ]
     const worksheet21 = XLSX.utils.aoa_to_sheet(worksheetData21)
     XLSX.utils.book_append_sheet(workbook2, worksheet21, '顺控')
     // 联锁画面
     const worksheetData22 = [
-      ['正常值', '模拟量', '数字量', '描述1', '描述2', '投切', '关系', '输出', '正常值'],
       // eslint-disable-next-line prettier/prettier
-      ['0', '1000PT001', '1000PT001_H', '1000PT001压力高', '>=4MPA', '1000PT001_BP', 'AND','1000PT001_OUT','0'],
-      ['0', '1000PT002', '1000PT002_H', '1000PT002压力高', '>=4MPA', '1000PT001_BP', '', '', ''],
-      ['1', '', '1000PT003_H', '1000PT003压力高', '', '', '', '', '']
+      ['画面','正常值', '模拟量', '数字量', '位号','描述1', '描述2', '投切', '关系', '输出','位号','描述1', '正常值'],
+      // eslint-disable-next-line prettier/prettier
+      ['US001','0', '1000PT001', '1000PT001_H','PT001', '1000PT001压力高', '>=4MPA', '1000PT001_BP', 'AND','1000PT001_OUT','PT001_OUT','关泵','0'],
+      // eslint-disable-next-line prettier/prettier
+      ['US001','0', '1000PT002', '1000PT002_H','PT002', '1000PT002压力高', '>=4MPA', '1000PT001_BP', '', '','','', ''],
+      // eslint-disable-next-line prettier/prettier
+      ['US001', '1', '', '1000PT003_H', 'PT003', '1000PT003压力高', '', '', '', '','','', '']
     ]
     const worksheet22 = XLSX.utils.aoa_to_sheet(worksheetData22)
     XLSX.utils.book_append_sheet(workbook2, worksheet22, '联锁')
     // OCS位置画面
     const worksheetData23 = [
-      ['名称', '位置', '楼层', '方位', '分光箱', '配电箱', '站号地址', '备注'],
+      ['名称', '装置', '楼层', '方位', '分光箱', '配电箱', '配电位置', '站号地址', '备注'],
       // eslint-disable-next-line prettier/prettier
-      ['1000RJU001', '脱硫', '1楼', '西北', '1000RJU001', '1000RJU001', '10#10','演示']
+      ['1000RJU001', '脱硫', '1楼', '西北', '1000RJU001', '1000RJU001', '脱硫1楼', '10#10','演示']
     ]
     const worksheet23 = XLSX.utils.aoa_to_sheet(worksheetData23)
     XLSX.utils.book_append_sheet(workbook2, worksheet23, '位置')
@@ -2335,7 +2391,6 @@ function generateXmlFilem7(filePath: string, json: any): void {
     })
   }
 }
-
 // 将 Excel 内容转换为典型回路 XML 的结构数据   M6  M7
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function excelToXmlContent(excel: ExcelContent): any {

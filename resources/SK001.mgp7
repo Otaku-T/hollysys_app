@@ -1,0 +1,3023 @@
+{
+    "document": {
+        "ver": 2,
+        "objcount": 7,
+        "BKPixmap": "",
+        "areaid": 0,
+        "pageproperty": {
+            "ver": 7,
+            "name": "SK001",
+            "des": "",
+            "domainno": "",
+            "screensize": 0,
+            "pagesize": [
+                1916,
+                976
+            ],
+            "refreshcycle": 1000,
+            "backgroundcolor": "#dedede",
+            "picbackground": 0,
+            "pagelevel": 1,
+            "area": 0,
+            "author": "",
+            "company": "",
+            "date": "2025-12-03T06:37:07Z",
+            "showscale": false,
+            "globalconfig": true,
+            "makeAlarmPoint": false,
+            "AlarmPoint": "",
+            "PipelineFlow": true,
+            "symbolautoupdate": false,
+            "symbolsize": 1,
+            "tempsel": "",
+            "wheelScale": true,
+            "mouseScale": 1,
+            "sizeScale": 0,
+            "gridwidth": 15,
+            "gridheight": 15
+        },
+        "pageparams": [
+        ],
+        "oldpageparams": [
+        ],
+        "elements": [
+            {
+                "ElementBaseVer": 2,
+                "type": "Group",
+                "id": 1,
+                "name": "步号",
+                "typeDes": "组合",
+                "groupVer": 1,
+                "link": false,
+                "visible": true,
+                "updateTime": "",
+                "location": "",
+                "tabOrder": true,
+                "allowOnlineSel": true,
+                "tabNumber": 0,
+                "areaInfo": -1,
+                "authority": 0,
+                "limitForm": 2,
+                "showFrame": true,
+                "borderColor": {
+                    "startColor": "#000000"
+                },
+                "borderStyle": 1,
+                "borderWidth": 1.0,
+                "fillColor": {
+                    "startColor": "#ff0000"
+                },
+                "roateAngle": 0.0,
+                "groupParentId": 0,
+                "localRect": [
+                    {
+                        "x": 195.69451904296875,
+                        "y": 50.888895205509527
+                    },
+                    {
+                        "x": 245.69451904296875,
+                        "y": 50.888895205509527
+                    },
+                    {
+                        "x": 245.69451904296875,
+                        "y": 90.888895205509513
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.888895205509513
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 50.888895205509527
+                    }
+                ],
+                "rotationPos": {
+                    "x": 220.69451904296875,
+                    "y": 70.888895205509527
+                },
+                "ZValue": 2060.0,
+                "TemplateGraph": 1,
+                "LockSymbol": false,
+                "LockSize": false,
+                "lockFreeRotation": false,
+                "LockedSymbolPwd": "",
+                "horMirror": false,
+                "verMirror": false,
+                "subItem": [
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Rectangle",
+                        "id": 3,
+                        "name": "Rectangle3",
+                        "typeDes": "矩形",
+                        "rectangleVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "showFrame": true,
+                        "borderColor": {
+                            "startColor": "#000000"
+                        },
+                        "borderStyle": 1,
+                        "borderWidth": 1.0,
+                        "fillColor": {
+                            "startColor": "#00000000"
+                        },
+                        "roateAngle": 0.0,
+                        "groupParentId": 1,
+                        "localRect": [
+                            {
+                                "x": 195.69451904296875,
+                                "y": 50.888895205509527
+                            },
+                            {
+                                "x": 245.69451904296875,
+                                "y": 50.888895205509527
+                            },
+                            {
+                                "x": 245.69451904296875,
+                                "y": 90.888895205509513
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.888895205509513
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 50.888895205509527
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 70.888895205509527
+                        },
+                        "ZValue": 0.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ff00ff00"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ff000000"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 2,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#00000000"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ff000000"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": -1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 2,
+                        "name": "Text2",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 1,
+                        "localRect": [
+                            {
+                                "x": 207.69451904296875,
+                                "y": 58.888895205509527
+                            },
+                            {
+                                "x": 233.69451904296875,
+                                "y": 58.888895205509527
+                            },
+                            {
+                                "x": 233.69451904296875,
+                                "y": 82.888895205509513
+                            },
+                            {
+                                "x": 207.69451904296875,
+                                "y": 82.888895205509513
+                            },
+                            {
+                                "x": 207.69451904296875,
+                                "y": 58.888895205509527
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 70.888895205509527
+                        },
+                        "ZValue": 1.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphTriggerTip",
+                                "Ty": 1,
+                                "Ver": 2,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "TipType": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "ShowText": "第一步"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "ShowPos": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "TagName": ""
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "ItemName": ""
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "Domain": -1.0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "Script": ""
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "bShowPer": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "Per": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MU": "OT"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MD": "OB"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "bNegative": 0
+                                    }
+                                ],
+                                "Act": 10,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                ]
+                            }
+                        ],
+                        "text": "UzE=",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#000000"
+                        },
+                        "font": "Arial,16,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    }
+                ],
+                "symbolInfo": [
+                    {
+                        "propertyDefault": -1,
+                        "propertyDefaultIndex": -1,
+                        "propertyDes": "域号",
+                        "propertyName": "domain",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 1,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 2,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 1,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10002",
+                        "propertyDefaultIndex": "20_GD_10002",
+                        "propertyDes": "点名",
+                        "propertyName": "tagname",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 1,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 2,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 1,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "S1",
+                        "propertyDefaultIndex": "S1",
+                        "propertyDes": "步号",
+                        "propertyName": "sept",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "des": "文字内容",
+                                "dynaName": "",
+                                "graphItemType": "graphitem",
+                                "groupItemId": 2,
+                                "id": "",
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "text",
+                                "name": "text",
+                                "parentItemId": 1,
+                                "value": "",
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "第一步",
+                        "propertyDefaultIndex": "第一步",
+                        "propertyDes": "步描述",
+                        "propertyName": "TIP",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "des": "Tip显示",
+                                "dynaName": "GraphTriggerTip",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "#2",
+                                "itemFormat": "%s",
+                                "itemProperty": "ShowText",
+                                "name": "ShowText",
+                                "parentItemId": 1,
+                                "propertyType": 0,
+                                "propertyValueType": 0,
+                                "type": 1,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    }
+                ]
+            },
+            {
+                "ElementBaseVer": 2,
+                "type": "Text",
+                "id": 2,
+                "name": "位号",
+                "typeDes": "文字",
+                "textVer": 1,
+                "link": false,
+                "visible": true,
+                "updateTime": "",
+                "location": "",
+                "tabOrder": true,
+                "allowOnlineSel": true,
+                "tabNumber": 0,
+                "areaInfo": -1,
+                "authority": 0,
+                "limitForm": 2,
+                "roateAngle": 0.0,
+                "groupParentId": 0,
+                "localRect": [
+                    {
+                        "x": 110.22219021526385,
+                        "y": 100.77777099609376
+                    },
+                    {
+                        "x": 150.22219021526385,
+                        "y": 100.77777099609376
+                    },
+                    {
+                        "x": 150.22219021526385,
+                        "y": 118.77777099609376
+                    },
+                    {
+                        "x": 110.22219021526385,
+                        "y": 118.77777099609376
+                    },
+                    {
+                        "x": 110.22219021526385,
+                        "y": 100.77777099609376
+                    }
+                ],
+                "rotationPos": {
+                    "x": 130.22219021526385,
+                    "y": 109.77777099609376
+                },
+                "ZValue": 2061.0,
+                "TemplateGraph": 1,
+                "LockSymbol": false,
+                "LockSize": false,
+                "lockFreeRotation": false,
+                "LockedSymbolPwd": "",
+                "horMirror": false,
+                "verMirror": false,
+                "text": "WFYwMQ==",
+                "autoFrame": true,
+                "scalFont": false,
+                "isVertcalText": false,
+                "textHAlign": 1,
+                "textVAlign": 1,
+                "textColor": {
+                    "startColor": "#000000"
+                },
+                "font": "Arial,12,-1,5,50,0,0,0,0,0",
+                "textWrap": 0
+            },
+            {
+                "ElementBaseVer": 2,
+                "type": "Group",
+                "id": 3,
+                "name": "开状态",
+                "typeDes": "组合",
+                "groupVer": 1,
+                "link": false,
+                "visible": true,
+                "updateTime": "",
+                "location": "",
+                "tabOrder": true,
+                "allowOnlineSel": true,
+                "tabNumber": 0,
+                "areaInfo": -1,
+                "authority": 0,
+                "limitForm": 2,
+                "showFrame": true,
+                "borderColor": {
+                    "startColor": "#000000"
+                },
+                "borderStyle": 1,
+                "borderWidth": 1.0,
+                "fillColor": {
+                    "startColor": "#00ff00"
+                },
+                "roateAngle": 0.0,
+                "groupParentId": 0,
+                "localRect": [
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 235.69451904296875,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 235.69451904296875,
+                        "y": 130.6666259765625
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 130.6666259765625
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.6666259765625
+                    }
+                ],
+                "rotationPos": {
+                    "x": 215.69451904296875,
+                    "y": 110.6666259765625
+                },
+                "ZValue": 2062.0,
+                "TemplateGraph": 1,
+                "LockSymbol": false,
+                "LockSize": false,
+                "lockFreeRotation": false,
+                "LockedSymbolPwd": "",
+                "horMirror": false,
+                "verMirror": false,
+                "subItem": [
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Rectangle",
+                        "id": 2,
+                        "name": "Rectangle2",
+                        "typeDes": "矩形",
+                        "rectangleVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "showFrame": true,
+                        "borderColor": {
+                            "startColor": "#000000"
+                        },
+                        "borderStyle": 1,
+                        "borderWidth": 1.0,
+                        "fillColor": {
+                            "startColor": "#00ff00"
+                        },
+                        "roateAngle": 0.0,
+                        "groupParentId": 3,
+                        "localRect": [
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.6666259765625
+                            },
+                            {
+                                "x": 235.69451904296875,
+                                "y": 90.6666259765625
+                            },
+                            {
+                                "x": 235.69451904296875,
+                                "y": 130.6666259765625
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 130.6666259765625
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.6666259765625
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 204.343168258667,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 0.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 3,
+                        "name": "O",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 3,
+                        "localRect": [
+                            {
+                                "x": 203.29451751708984,
+                                "y": 92.6666259765625
+                            },
+                            {
+                                "x": 228.09452056884768,
+                                "y": 92.6666259765625
+                            },
+                            {
+                                "x": 228.09452056884768,
+                                "y": 128.6666259765625
+                            },
+                            {
+                                "x": 203.29451751708984,
+                                "y": 128.6666259765625
+                            },
+                            {
+                                "x": 203.29451751708984,
+                                "y": 92.6666259765625
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 1.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ff000000"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ff00ff00"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKON",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    },
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKOF",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": 0,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "text": "Tw==",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#000000"
+                        },
+                        "font": "Arial,30,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 4,
+                        "name": "X",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 3,
+                        "localRect": [
+                            {
+                                "x": 204.09452056884768,
+                                "y": 91.066627502441378
+                            },
+                            {
+                                "x": 227.29451751708984,
+                                "y": 91.066627502441378
+                            },
+                            {
+                                "x": 227.29451751708984,
+                                "y": 130.26662445068359
+                            },
+                            {
+                                "x": 204.09452056884768,
+                                "y": 130.26662445068359
+                            },
+                            {
+                                "x": 204.09452056884768,
+                                "y": 91.066627502441378
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 2.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ffffff00"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ff00ff00"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKON",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 1
+                                    },
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKOF",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": "0",
+                                        "LogicSign": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "text": "WA==",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#ffff00"
+                        },
+                        "font": "Arial,32,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    }
+                ],
+                "symbolInfo": [
+                    {
+                        "propertyDefault": -1,
+                        "propertyDes": "域号",
+                        "propertyName": "domain",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_XV_001",
+                        "propertyDefaultIndex": "20_XV_001",
+                        "propertyDes": "阀门名",
+                        "propertyName": "tagname",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10002",
+                        "propertyDefaultIndex": "20_GD_10002",
+                        "propertyDes": "步号",
+                        "propertyName": "step",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": 1,
+                        "propertyDes": "显示步(不关联属性)",
+                        "propertyName": "cnt",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    }
+                ]
+            },
+            {
+                "ElementBaseVer": 2,
+                "type": "Group",
+                "id": 4,
+                "name": "关状态",
+                "typeDes": "组合",
+                "groupVer": 1,
+                "link": false,
+                "visible": true,
+                "updateTime": "",
+                "location": "",
+                "tabOrder": true,
+                "allowOnlineSel": true,
+                "tabNumber": 0,
+                "areaInfo": -1,
+                "authority": 0,
+                "limitForm": 2,
+                "showFrame": true,
+                "borderColor": {
+                    "startColor": "#000000"
+                },
+                "borderStyle": 1,
+                "borderWidth": 1.0,
+                "fillColor": {
+                    "startColor": "#00ff00"
+                },
+                "roateAngle": 0.0,
+                "groupParentId": 0,
+                "localRect": [
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 235.69451904296875,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 235.69451904296875,
+                        "y": 130.6666259765625
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 130.6666259765625
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.6666259765625
+                    }
+                ],
+                "rotationPos": {
+                    "x": 215.69451904296875,
+                    "y": 110.6666259765625
+                },
+                "ZValue": 2063.0,
+                "TemplateGraph": 1,
+                "LockSymbol": false,
+                "LockSize": false,
+                "lockFreeRotation": false,
+                "LockedSymbolPwd": "",
+                "horMirror": false,
+                "verMirror": false,
+                "subItem": [
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Rectangle",
+                        "id": 2,
+                        "name": "Rectangle2",
+                        "typeDes": "矩形",
+                        "rectangleVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "showFrame": true,
+                        "borderColor": {
+                            "startColor": "#000000"
+                        },
+                        "borderStyle": 1,
+                        "borderWidth": 1.0,
+                        "fillColor": {
+                            "startColor": "#ff0000"
+                        },
+                        "roateAngle": 0.0,
+                        "groupParentId": 4,
+                        "localRect": [
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.6666259765625
+                            },
+                            {
+                                "x": 235.69451904296875,
+                                "y": 90.6666259765625
+                            },
+                            {
+                                "x": 235.69451904296875,
+                                "y": 130.6666259765625
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 130.6666259765625
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.6666259765625
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 204.343168258667,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 0.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 3,
+                        "name": "O",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 4,
+                        "localRect": [
+                            {
+                                "x": 203.29451751708984,
+                                "y": 92.6666259765625
+                            },
+                            {
+                                "x": 228.09452056884768,
+                                "y": 92.6666259765625
+                            },
+                            {
+                                "x": 228.09452056884768,
+                                "y": 128.6666259765625
+                            },
+                            {
+                                "x": 203.29451751708984,
+                                "y": 128.6666259765625
+                            },
+                            {
+                                "x": 203.29451751708984,
+                                "y": 92.6666259765625
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 1.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ff000000"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ffff0000"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKON",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": 0,
+                                        "LogicSign": 0
+                                    },
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKOF",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "text": "Tw==",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#000000"
+                        },
+                        "font": "Arial,30,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 4,
+                        "name": "X",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 4,
+                        "localRect": [
+                            {
+                                "x": 204.09452056884768,
+                                "y": 91.0666275024414
+                            },
+                            {
+                                "x": 227.29451751708984,
+                                "y": 91.0666275024414
+                            },
+                            {
+                                "x": 227.29451751708984,
+                                "y": 130.26662445068359
+                            },
+                            {
+                                "x": 204.09452056884768,
+                                "y": 130.26662445068359
+                            },
+                            {
+                                "x": 204.09452056884768,
+                                "y": 91.0666275024414
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 2.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ffffff00"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ffff0000"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKON",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 0,
+                                        "LogicSign": 1
+                                    },
+                                    {
+                                        "LeftValue": "20_XV_001",
+                                        "LeftValueItem": "FBKOF",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "text": "WA==",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#ffff00"
+                        },
+                        "font": "Arial,32,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    }
+                ],
+                "symbolInfo": [
+                    {
+                        "propertyDefault": -1,
+                        "propertyDes": "域号",
+                        "propertyName": "domain",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_XV_001",
+                        "propertyDefaultIndex": "20_XV_001",
+                        "propertyDes": "阀门名",
+                        "propertyName": "tagname",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10002",
+                        "propertyDefaultIndex": "20_GD_10002",
+                        "propertyDes": "步号",
+                        "propertyName": "step",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": 1,
+                        "propertyDes": "显示步(不关联属性)",
+                        "propertyName": "cnt",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 4,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    }
+                ]
+            },
+            {
+                "ElementBaseVer": 2,
+                "type": "Group",
+                "id": 5,
+                "name": "步计时",
+                "typeDes": "组合",
+                "groupVer": 1,
+                "link": false,
+                "visible": true,
+                "updateTime": "",
+                "location": "",
+                "tabOrder": true,
+                "allowOnlineSel": true,
+                "tabNumber": 0,
+                "areaInfo": -1,
+                "authority": 0,
+                "limitForm": 2,
+                "showFrame": true,
+                "borderColor": {
+                    "startColor": "#000000"
+                },
+                "borderStyle": 1,
+                "borderWidth": 1.0,
+                "fillColor": {
+                    "startColor": "#c0c0c0"
+                },
+                "roateAngle": 0.0,
+                "groupParentId": 0,
+                "localRect": [
+                    {
+                        "x": 235.77777099609375,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 245.77777099609375,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 245.77777099609375,
+                        "y": 490.6666259765625
+                    },
+                    {
+                        "x": 235.77777099609375,
+                        "y": 490.6666259765625
+                    },
+                    {
+                        "x": 235.77777099609375,
+                        "y": 90.6666259765625
+                    }
+                ],
+                "rotationPos": {
+                    "x": 240.77777099609375,
+                    "y": 290.6666259765625
+                },
+                "ZValue": 2064.0,
+                "TemplateGraph": 1,
+                "LockSymbol": false,
+                "LockSize": false,
+                "lockFreeRotation": false,
+                "LockedSymbolPwd": "",
+                "horMirror": false,
+                "verMirror": false,
+                "subItem": [
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Rectangle",
+                        "id": 2,
+                        "name": "Rectangle2",
+                        "typeDes": "矩形",
+                        "rectangleVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "showFrame": true,
+                        "borderColor": {
+                            "startColor": "#000000"
+                        },
+                        "borderStyle": 1,
+                        "borderWidth": 1.0,
+                        "fillColor": {
+                            "startColor": "#00000000"
+                        },
+                        "roateAngle": 0.0,
+                        "groupParentId": 5,
+                        "localRect": [
+                            {
+                                "x": 235.77776841752984,
+                                "y": 90.6666259765627
+                            },
+                            {
+                                "x": 245.77777318590145,
+                                "y": 90.6666259765627
+                            },
+                            {
+                                "x": 245.77777318590145,
+                                "y": 490.66662597656273
+                            },
+                            {
+                                "x": 235.77776841752984,
+                                "y": 490.66662597656273
+                            },
+                            {
+                                "x": 235.77776841752984,
+                                "y": 90.6666259765627
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 240.77777080171563,
+                            "y": 290.66662597656273
+                        },
+                        "ZValue": 0.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaFillColor",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "TagName": "20_GD_10001"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "ItemName": "AV"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "Domain": -1.0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "UseRDB": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MU": "60"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MD": 0.0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MUItem": "MU"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MDItem": "MD"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "fillClr": "#ff0000ff"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "FillDir": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MaxFill": 100.0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "MinFill": 0.0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "ReSet": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "sIsShowAlarm": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "sHHfillClr": "#ffff0000"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "sHfillClr": "#ffffff00"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "sLfillClr": "#ffffff00"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "sLLfillClr": "#ffff0000"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "symbolInfo": [
+                    {
+                        "propertyDefault": -1,
+                        "propertyDes": "域号",
+                        "propertyName": "domain",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "des": "填充特性",
+                                "dynaName": "GraphDynaFillColor",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "#3",
+                                "itemFormat": "%s",
+                                "itemProperty": "Domain",
+                                "name": "Domain",
+                                "parentItemId": 5,
+                                "propertyType": 0,
+                                "propertyValueType": 1,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 5,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10001",
+                        "propertyDefaultIndex": "20_GD_10001",
+                        "propertyDes": "计时点名",
+                        "propertyName": "time",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "des": "填充特性",
+                                "dynaName": "GraphDynaFillColor",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "#1",
+                                "itemFormat": "%s",
+                                "itemProperty": "TagName",
+                                "name": "TagName",
+                                "parentItemId": 5,
+                                "propertyType": 0,
+                                "propertyValueType": 0,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10002",
+                        "propertyDefaultIndex": "20_GD_10002",
+                        "propertyDes": "步序点名",
+                        "propertyName": "step",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 5,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "60",
+                        "propertyDefaultIndex": "60",
+                        "propertyDes": "显示上限",
+                        "propertyName": "MU",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "des": "填充特性",
+                                "dynaName": "GraphDynaFillColor",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "#5",
+                                "itemFormat": "%s",
+                                "itemProperty": "MU",
+                                "name": "MU",
+                                "parentItemId": 5,
+                                "propertyType": 0,
+                                "propertyValueType": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": 0,
+                        "propertyDes": "显示下限",
+                        "propertyName": "MD",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "des": "填充特性",
+                                "dynaName": "GraphDynaFillColor",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "#6",
+                                "itemFormat": "%s",
+                                "itemProperty": "MD",
+                                "name": "MD",
+                                "parentItemId": 5,
+                                "propertyType": 0,
+                                "propertyValueType": 3,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "#0000ff",
+                        "propertyDefaultIndex": "#0000ff",
+                        "propertyDes": "颜色",
+                        "propertyName": "color",
+                        "propertyValueType": "color",
+                        "symbolPropertyList": [
+                            {
+                                "des": "填充特性",
+                                "dynaName": "GraphDynaFillColor",
+                                "groupItemId": 2,
+                                "id": 1,
+                                "index": "#9",
+                                "itemFormat": "%s",
+                                "itemProperty": "fillClr",
+                                "name": "fillClr",
+                                "parentItemId": 5,
+                                "propertyType": 0,
+                                "propertyValueType": 2,
+                                "type": 0,
+                                "valueType": "color"
+                            }
+                        ],
+                        "typeValue": 1
+                    },
+                    {
+                        "propertyDefault": 1,
+                        "propertyDes": "显示步号(不关联属性)",
+                        "propertyName": "cnt",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                        ],
+                        "typeValue": 0
+                    }
+                ]
+            },
+            {
+                "ElementBaseVer": 2,
+                "type": "Group",
+                "id": 6,
+                "name": "开关量",
+                "typeDes": "组合",
+                "groupVer": 1,
+                "link": false,
+                "visible": true,
+                "updateTime": "",
+                "location": "",
+                "tabOrder": true,
+                "allowOnlineSel": true,
+                "tabNumber": 0,
+                "areaInfo": -1,
+                "authority": 0,
+                "limitForm": 2,
+                "showFrame": true,
+                "borderColor": {
+                    "startColor": "#000000"
+                },
+                "borderStyle": 1,
+                "borderWidth": 1.0,
+                "fillColor": {
+                    "startColor": "#00ff00"
+                },
+                "roateAngle": 0.0,
+                "groupParentId": 0,
+                "localRect": [
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 235.69451904296875,
+                        "y": 90.6666259765625
+                    },
+                    {
+                        "x": 235.69451904296875,
+                        "y": 130.6666259765625
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 130.6666259765625
+                    },
+                    {
+                        "x": 195.69451904296875,
+                        "y": 90.6666259765625
+                    }
+                ],
+                "rotationPos": {
+                    "x": 215.69451904296875,
+                    "y": 110.6666259765625
+                },
+                "ZValue": 2065.0,
+                "TemplateGraph": 1,
+                "LockSymbol": false,
+                "LockSize": false,
+                "lockFreeRotation": false,
+                "LockedSymbolPwd": "",
+                "horMirror": false,
+                "verMirror": false,
+                "DynaArray": [
+                    {
+                        "Na": "GraphTriggerTip",
+                        "Ty": 1,
+                        "Ver": 2,
+                        "ID": 1,
+                        "Pars": [
+                            {
+                                "Ref": "",
+                                "TipType": 0
+                            },
+                            {
+                                "Ref": "",
+                                "ShowText": ""
+                            },
+                            {
+                                "Ref": "",
+                                "ShowPos": 0
+                            },
+                            {
+                                "Ref": "",
+                                "TagName": "20_GD_10012_H"
+                            },
+                            {
+                                "Ref": "",
+                                "ItemName": "DS"
+                            },
+                            {
+                                "Ref": "",
+                                "Domain": -1.0
+                            },
+                            {
+                                "Ref": "",
+                                "Script": ""
+                            },
+                            {
+                                "Ref": "",
+                                "bShowPer": 0
+                            },
+                            {
+                                "Ref": "",
+                                "Per": 0
+                            },
+                            {
+                                "Ref": "",
+                                "MU": "OT"
+                            },
+                            {
+                                "Ref": "",
+                                "MD": "OB"
+                            },
+                            {
+                                "Ref": "",
+                                "bNegative": 0
+                            }
+                        ],
+                        "Act": 10,
+                        "bRun": true,
+                        "Key": 16777221,
+                        "Not": false,
+                        "Script": false,
+                        "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                        "CondValue": null,
+                        "CondValue2": null,
+                        "Conditions": [
+                        ]
+                    }
+                ],
+                "subItem": [
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Rectangle",
+                        "id": 2,
+                        "name": "Rectangle2",
+                        "typeDes": "矩形",
+                        "rectangleVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "showFrame": true,
+                        "borderColor": {
+                            "startColor": "#000000"
+                        },
+                        "borderStyle": 1,
+                        "borderWidth": 1.0,
+                        "fillColor": {
+                            "startColor": "#00ff00"
+                        },
+                        "roateAngle": 0.0,
+                        "groupParentId": 6,
+                        "localRect": [
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.6666259765625
+                            },
+                            {
+                                "x": 235.69451904296875,
+                                "y": 90.6666259765625
+                            },
+                            {
+                                "x": 235.69451904296875,
+                                "y": 130.6666259765625
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 130.6666259765625
+                            },
+                            {
+                                "x": 195.69451904296875,
+                                "y": 90.6666259765625
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 204.343168258667,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 0.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 3,
+                        "name": "O",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 6,
+                        "localRect": [
+                            {
+                                "x": 203.29451751708984,
+                                "y": 92.6666259765625
+                            },
+                            {
+                                "x": 228.09452056884768,
+                                "y": 92.6666259765625
+                            },
+                            {
+                                "x": 228.09452056884768,
+                                "y": 128.6666259765625
+                            },
+                            {
+                                "x": 203.29451751708984,
+                                "y": 128.6666259765625
+                            },
+                            {
+                                "x": 203.29451751708984,
+                                "y": 92.6666259765625
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 1.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ff000000"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ff00ff00"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10012_H",
+                                        "LeftValueItem": "DV",
+                                        "DomainNo": -1,
+                                        "Sign": 0,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "text": "Tw==",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#000000"
+                        },
+                        "font": "Arial,30,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    },
+                    {
+                        "ElementBaseVer": 2,
+                        "type": "Text",
+                        "id": 4,
+                        "name": "X",
+                        "typeDes": "文字",
+                        "textVer": 1,
+                        "link": false,
+                        "visible": true,
+                        "updateTime": "",
+                        "location": "",
+                        "tabOrder": true,
+                        "allowOnlineSel": true,
+                        "tabNumber": 0,
+                        "areaInfo": -1,
+                        "authority": 0,
+                        "limitForm": 2,
+                        "roateAngle": 0.0,
+                        "groupParentId": 6,
+                        "localRect": [
+                            {
+                                "x": 204.09452056884768,
+                                "y": 91.06662750244152
+                            },
+                            {
+                                "x": 227.29451751708984,
+                                "y": 91.06662750244152
+                            },
+                            {
+                                "x": 227.29451751708984,
+                                "y": 130.26662445068359
+                            },
+                            {
+                                "x": 204.09452056884768,
+                                "y": 130.26662445068359
+                            },
+                            {
+                                "x": 204.09452056884768,
+                                "y": 91.06662750244152
+                            }
+                        ],
+                        "rotationPos": {
+                            "x": 220.69451904296875,
+                            "y": 110.6666259765625
+                        },
+                        "ZValue": 2.0,
+                        "TemplateGraph": 1,
+                        "LockSymbol": false,
+                        "LockSize": false,
+                        "lockFreeRotation": false,
+                        "LockedSymbolPwd": "",
+                        "horMirror": false,
+                        "verMirror": false,
+                        "DynaArray": [
+                            {
+                                "Na": "GraphDynaHideFeature",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10002",
+                                        "LeftValueItem": "AV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "Na": "GraphDynaChangeClr",
+                                "Ty": 0,
+                                "Ver": 1,
+                                "ID": 1,
+                                "Pars": [
+                                    {
+                                        "Ref": "",
+                                        "ChClr": "#ffffff00"
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFullClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsFrameClr": 0
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsTextClr": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "IsRecover": 1
+                                    },
+                                    {
+                                        "Ref": "",
+                                        "RecClr": "#ff00ff00"
+                                    }
+                                ],
+                                "Act": 1,
+                                "bRun": true,
+                                "Key": 16777221,
+                                "Not": false,
+                                "Script": false,
+                                "ScripText": "Ly9FZGl0IHlvdXIgY29kZSBoZXJlIHRoZW4gQXNzaWduIHRoZSBmaW5hbCByZXN1bHQgdG8gQ2FsY1JldApib29sZWFuIENhbGNSZXQgPSBmYWxzZTsKcmV0dXJuIENhbGNSZXQ7Cg==",
+                                "CondValue": null,
+                                "CondValue2": null,
+                                "Conditions": [
+                                    {
+                                        "LeftValue": "20_GD_10012_H",
+                                        "LeftValueItem": "DV",
+                                        "DomainNo": -1,
+                                        "Sign": 1,
+                                        "RightValue": 1,
+                                        "LogicSign": 1
+                                    }
+                                ]
+                            }
+                        ],
+                        "text": "WA==",
+                        "autoFrame": true,
+                        "scalFont": false,
+                        "isVertcalText": false,
+                        "textHAlign": 1,
+                        "textVAlign": 1,
+                        "textColor": {
+                            "startColor": "#ffff00"
+                        },
+                        "font": "Arial,32,-1,5,50,0,0,0,0,0",
+                        "textWrap": 0
+                    }
+                ],
+                "symbolInfo": [
+                    {
+                        "propertyDefault": -1,
+                        "propertyDes": "域号",
+                        "propertyName": "domain",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "des": "Tip显示",
+                                "dynaName": "GraphTriggerTip",
+                                "groupItemId": 6,
+                                "id": 1,
+                                "index": "#6",
+                                "itemFormat": "%s",
+                                "itemProperty": "Domain",
+                                "name": "Domain",
+                                "parentItemId": 0,
+                                "propertyType": 0,
+                                "propertyValueType": 1,
+                                "type": 1,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10012_H",
+                        "propertyDefaultIndex": "20_GD_10012_H",
+                        "propertyDes": "阀门名",
+                        "propertyName": "tagname",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "des": "Tip显示",
+                                "dynaName": "GraphTriggerTip",
+                                "groupItemId": 6,
+                                "id": 1,
+                                "index": "#4",
+                                "itemFormat": "%s",
+                                "itemProperty": "TagName",
+                                "name": "TagName",
+                                "parentItemId": 0,
+                                "propertyType": 0,
+                                "propertyValueType": 0,
+                                "type": 1,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": "20_GD_10002",
+                        "propertyDefaultIndex": "20_GD_10002",
+                        "propertyDes": "步号",
+                        "propertyName": "step",
+                        "propertyValueType": "text",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "text"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "tagName-all",
+                                "name": "tagName-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "text"
+                            }
+                        ],
+                        "typeValue": 0
+                    },
+                    {
+                        "propertyDefault": 1,
+                        "propertyDes": "显示步(不关联属性)",
+                        "propertyName": "cnt",
+                        "propertyValueType": "number",
+                        "symbolPropertyList": [
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 3,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "隐藏特性",
+                                "dynaName": "GraphDynaHideFeature",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            },
+                            {
+                                "conditationValue": "",
+                                "des": "变色特性",
+                                "dynaName": "GraphDynaChangeClr",
+                                "groupItemId": 4,
+                                "id": 1,
+                                "index": "",
+                                "itemFormat": "%s",
+                                "itemProperty": "domainNo-all",
+                                "name": "domainNo-all",
+                                "parentItemId": 6,
+                                "type": 0,
+                                "valueType": "number"
+                            }
+                        ],
+                        "typeValue": 0
+                    }
+                ]
+            }
+        ],
+        "dynaTagInfo": [
+        ],
+        "PageScript": [
+            {
+                "ScriptTitle": "main",
+                "ScriptContent": "ZnVuY3Rpb24gb25fVGltZXIoKQp7Cn0KCmZ1bmN0aW9uIG9uX1N0YXJ0T25saW5lKCkKewp9CgpmdW5jdGlvbiBvbl9TdG9wT25saW5lKCkKewp9CgpmdW5jdGlvbiBvbl9MQnV0dG9uQ2xpY2soeCx5KQp7Cn0KCmZ1bmN0aW9uIG9uX1JCdXR0b25DbGljayh4LHkpCnsKfQoKZnVuY3Rpb24gb25fTEJ1dHRvbkRCQ2xpY2soeCx5KQp7Cn0KCmZ1bmN0aW9uIG9uX1JCdXR0b25EQkNsaWNrKHgseSkKewp9CgovL1VuaXQgVGVzdCBCZWdpbgppZiAoVjguUEFSQU0uZW5hYmxlX3NlbGZfdGVzdCkKewogICAgb25fVGltZXIoKQogICAgb25fU3RhcnRPbmxpbmUoKQogICAgb25fU3RvcE9ubGluZSgpCiAgICBvbl9MQnV0dG9uQ2xpY2soMCwgMCkKICAgIG9uX1JCdXR0b25DbGljaygwLCAwKQogICAgb25fTEJ1dHRvbkRCQ2xpY2soMCwgMCkKICAgIG9uX1JCdXR0b25EQkNsaWNrKDAsIDApCn0KLy9Vbml0IFRlc3QgRW5kCg=="
+            }
+        ]
+    }
+}

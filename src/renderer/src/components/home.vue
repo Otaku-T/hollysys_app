@@ -16,7 +16,7 @@ function create_hollysys(): void {
 }
 // 功能测试按钮
 function test_sw(): void {
-  window.electron.ipcRenderer.send('test_sw')
+  window.electron.ipcRenderer.send('hollysysHIM_c')
 }
 // 路由跳转
 function login_zhaobiao(): void {

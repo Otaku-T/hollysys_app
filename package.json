@@ -1,6 +1,6 @@
 {
   "name": "hollysys",
-  "version": "2.2.7",
+  "version": "2.3.0",
   "description": "HOLLYSYS的MACS的辅助APP",
   "main": "./out/main/index.js",
   "author": "红烧肉",

@@ -3,7 +3,6 @@ import { join } from 'path'
 import { electronApp, optimizer, is } from '@electron-toolkit/utils'
 import icon from '../renderer/src/assets/logo.png?asset'
 import {
-  test_sw,
   open_files_dialog,
   DirectoryNode,
   create_hollysys,
@@ -99,7 +98,6 @@ function createWindow(): void {
 // IPC通信接口合集
 function setupIpc(): void {
   // 调用组态IPC通信函数
-  ipcMain.on('test_sw', test_sw)
   ipcMain.on('open-files-dialog', open_files_dialog)
   ipcMain.on('create_hollysys', create_hollysys)
   ipcMain.on('hollysysDATA', hollysysDATA)
