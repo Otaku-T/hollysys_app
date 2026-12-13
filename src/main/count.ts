@@ -296,8 +296,8 @@ export function hmiSKjson(data: string[][]): any {
     safeReplacedJson.symbolInfo[2].propertyDefaultIndex = data[i][0]
     safeReplacedJson.subItem[1].text = Buffer.from(data[i][0], 'utf8').toString('base64')
     //修改属性4，步描述i
-    safeReplacedJson.symbolInfo[2].propertyDefault = data[i][DS_index]
-    safeReplacedJson.symbolInfo[2].propertyDefaultIndex = data[i][DS_index]
+    safeReplacedJson.symbolInfo[3].propertyDefault = data[i][DS_index]
+    safeReplacedJson.symbolInfo[3].propertyDefaultIndex = data[i][DS_index]
     safeReplacedJson.subItem[1].DynaArray[0].Pars[1].ShowText = data[i][DS_index]
     //修改位置
     for (let k = 0; k < safeReplacedJson.localRect.length; k++) {

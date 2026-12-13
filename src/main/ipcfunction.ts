@@ -1015,7 +1015,7 @@ export async function hollysysHIM_m(): Promise<void> {
         // 获取文件名,绝对路径
         const file = Exceldata_3d[i][0][0] + '.mgp7'
         const index = files.indexOf(file)
-        // console.log(file)
+        // console.log(file)*
         if (index === -1) {
           continue
         }
@@ -1026,10 +1026,11 @@ export async function hollysysHIM_m(): Promise<void> {
         // console.log(`dete: ${Exceldata_3d[i]}`)
         for (let k = 4; k < Exceldata_3d[i][0].length; k++) {
           hmiFileContent = fs.readFileSync(folderPath, 'utf8')
-          // console.log(`替换几次: ${k}`);
+          // console.log(`ti huan ji ci: ${k}`)
           // 一个画面中有多少点要替换
-          for (let j = 1; j < Exceldata_3d[i].length; j++) {
-            // console.log(`点次数: ${j}`);
+          for (let j = 0; j < Exceldata_3d[i].length; j++) {
+            // console.log(`dian ci shu: ${j}`)
+            // console.log('ti huan', Exceldata_3d[i][j][1], Exceldata_3d[i][j][k])
             if (Exceldata_3d[i][j][k] !== '' && Exceldata_3d[i][j][k] !== undefined) {
               const regex = new RegExp(Exceldata_3d[i][j][1], 'g') // 创建带全局标志的正则表达式
               hmiFileContent = hmiFileContent.replace(regex, Exceldata_3d[i][j][k]) // 重新赋值
@@ -1037,9 +1038,8 @@ export async function hollysysHIM_m(): Promise<void> {
           }
           const name = new RegExp(Exceldata_3d[i][0][0], 'g') // 创建带全局标志的正则表达式
           hmiFileContent = hmiFileContent.replace(name, k - 4 + Exceldata_3d[i][0][0]) // 替换画面名
-          // console.log('替换', Exceldata?.jsonData[i][j][0], Exceldata?.jsonData[i][j][k])
           const outputFilePath = join(folderPath3, `${k - 4 + file}`)
-          // console.log(`路径: ${outputFilePath}`);
+          // console.log(`路径: ${outputFilePath}`)
           // 将文本内容写入文件
           fs.writeFile(outputFilePath, hmiFileContent, 'utf8', (err) => {
             if (err) {
@@ -1604,8 +1604,15 @@ function classification(datapath: string): void {
         ) {
           continue
         } else {
-          // 修复后代码（精准提取PTLAF）
-          const firstPTLAF = workbookdata[i][j][0].match(/[PTLAF]/i)?.[0] ?? ''
+          let firstPTLAF = ''
+          // 检查是否为字母（A-Z, a-z）
+          if (/[a-zA-Z]/.test(workbookdata[i][j][0][0])) {
+            // 修复后代码（精准提取PTLAF）
+            firstPTLAF = workbookdata[i][j][0].match(/[PTLAFKMXH]/i)?.[0] ?? ''
+          } else {
+            // 获取第一个字符
+            firstPTLAF = workbookdata[i][j][0].match(/[a-zA-Z]/)?.[0] || ''
+          }
           // 去除字母和下划线加上站号作为分组编号
           let rawString =
             workbookdata[i][j][2] + //站号
@@ -1615,8 +1622,8 @@ function classification(datapath: string): void {
           // if (workbookdata[i][j][0][-1] === 'A') rawString += 'A'
           // 获取最后一个字符
           const lastChar = workbookdata[i][j][0].charAt(workbookdata[i][j][0].length - 1)
-          // 检查是否为字母（A-Z, a-z）
-          if (/[a-zA-Z]/.test(lastChar)) {
+          // 检查是否为字母（A-F, a-f）
+          if (/[a-fA-F]/.test(lastChar)) {
             rawString += lastChar
           }
           // 提取已有的分组编号

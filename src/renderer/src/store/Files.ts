@@ -39,6 +39,7 @@ export const useTabsStore = defineStore('tabs', {
         if (this.files_tabs_data.id >= index) {
           this.files_tabs_data.id = Math.max(0, this.files_tabs_data.id - 1)
         }
+        this.files_tabs_data.path.splice(index, 1)
         this.files_tabs_data.name.splice(index, 1)
         this.files_tabs_data.text.splice(index, 1)
         this.files_tabs_data.save.splice(index, 1)

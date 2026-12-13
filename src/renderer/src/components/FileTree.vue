@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { defineProps } from 'vue'
+// import { defineProps } from 'vue'
 import { type DirectoryNode } from '../types'
 import { useTabsStore } from '../store/Files'
 const tabsStore = useTabsStore()
